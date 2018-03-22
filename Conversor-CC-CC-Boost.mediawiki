@@ -1,0 +1,25 @@
+==Modo de condução contínua (MMC)==
+
+# Simulação em regime permanente
+# Projeto dos componentes 
+# Modelagem do conversor
+# Verificação da planta de controle
+# Projeto do controlador
+# Simulação do controle digital
+# Implementação do controlador digital
+# Projeto do protótipo
+# Verificação experimental
+# Documentação via artigo
+
+==Modo de condução descontínua (MCD)==
+
+# Simulação em regime permanente
+# Projeto dos componentes 
+# Modelagem do conversor
+# Verificação da planta de controle
+# Projeto do controlador
+# Simulação do controle digital
+# Implementação do controlador digital
+# Projeto do protótipo
+# Verificação experimental
+# Documentação via artigo
