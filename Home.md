@@ -1,4 +1,5 @@
 ===Configurações topológicas===
+
 ====Buck====
 # [[Conversor CC-CC Buck]]
 ## Modo de condução contínua (MMC)
